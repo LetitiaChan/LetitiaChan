@@ -10,7 +10,7 @@ Building practical developer tools for **AI coding CLIs**, **Markdown workflows*
 
 | Project | Description |
 | --- | --- |
-| [**md-color**](https://github.com/LetitiaChan/md-color) | Claude Code terminal plugin that colors `**bold**` (pink) and `` `inline code` `` (green) with the Catppuccin Mocha palette (like Codex TUI). / 给 Claude Code 终端回复里的加粗和行内代码上色。 |
+| [**claude-code-md-color**](https://github.com/LetitiaChan/claude-code-md-color) | Claude Code terminal plugin that colors `**bold**` (pink) and `` `inline code` `` (green) with the Catppuccin Mocha palette (like Codex TUI). / 给 Claude Code 终端回复里的加粗和行内代码上色。 |
 | [**agy-md-color**](https://github.com/LetitiaChan/agy-md-color) | Antigravity CLI terminal coloring wrapper (Catppuccin Mocha palette, zero-dependency Windows ConPTY). / Antigravity CLI 终端着色包装器。 |
 | [**workbuddy-skins**](https://github.com/LetitiaChan/workbuddy-skins) | One-click themes for Workbuddy Desktop on macOS via loopback CDP injection. / 给 Workbuddy Desktop 一键换肤。 |
 
